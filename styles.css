@@ -1,0 +1,130 @@
+.principal{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+header{
+    background-color: #4ca8af;
+    color: white;
+    padding: 2.5%;
+    display: flex;
+    flex-direction: column;
+    text-decoration: underline; 
+    width: 20vw;
+    height:100vh;
+}
+
+
+.Navegacion{
+    display: flex;
+    align-items: left;
+    gap: 1.5rem;
+}
+
+.navegacion ul {
+    list-style: none;
+}
+
+.Navegacion a{
+    display: block;
+    padding: 1rem 1.5rem;
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.Modulo_A{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    height: 40vh;
+    width: 65vw;
+    justify-content: space-between;
+    padding: 1.5%;
+    background-color: #4ca8af;
+}
+.Modulo_A:hover{
+    transition: 0.5s linear;
+    color: aqua;
+}
+
+.Noticia1{
+    justify-items: center;
+    width: 20vw;
+    height: 100px;
+    background-color: #4c66af;
+}
+
+.Noticia2{
+    justify-items: center;
+    width: 20vw;
+    height: 100px;
+    background-color: #4c66af;
+}
+
+.Noticia3{
+    justify-items: center;
+    width: 20vw;
+    height: 100px;
+    background-color: #4c66af;
+}
+
+
+.Modulo_D{
+    background-color: antiquewhite;
+    display: flex;
+    flex-wrap: wrap;
+    width: 35vw;
+    height: 20vh;
+}
+
+.Modulo C{
+    display: flex;
+    flex-direction: row;
+    width: 40%;
+    height: 80%;
+}
+
+.Experimento_A{
+    background-color: blanchedalmond;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+}
+
+.Experimento_B{
+    background-color: blanchedalmond;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+}
+.Experimento_C{
+    background-color: blanchedalmond;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+}
+
+.Modulo E{
+    background-color: white;
+    color: #2e437d;
+    position: fixed;
+}
+
+.Modulo_F{
+    display: flex;
+    justify-items: center;
+    background-color: rgb(215, 250, 215);
+    width: 35vw;
+    height: 20vh;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+}
+
+.Modulo_F:hover{
+    transition: 0.3s linear;
+    color: aqua;
+    transform: scale(110%);
+
+}
+
+
+@media (max-width: 600px){
+    body{
+        flex-direction: columns;
+    }
+}
